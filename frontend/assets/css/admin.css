@@ -1,0 +1,86 @@
+/* Admin area styles (loaded after style.css) */
+
+.login-wrap {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+.login-panel { width: 100%; max-width: 26rem; }
+.login-panel .brand-mark { display: grid; width: 3rem; height: 3rem; font-size: 1rem; }
+
+.admin-bar {
+  background: var(--navy);
+  color: #fff;
+  padding-block: 0.75rem;
+}
+.admin-bar h1 { color: #fff; font-size: 1.1rem; margin: 0; }
+.admin-bar .who { color: #c9d8e6; font-size: 0.9rem; overflow-wrap: anywhere; }
+.admin-bar .btn-outline-light { min-height: 38px; }
+
+.admin-tabs {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  overflow-x: auto;
+}
+.admin-tabs ul { display: flex; gap: 0.25rem; list-style: none; margin: 0; padding: 0; white-space: nowrap; }
+.admin-tabs button {
+  background: none;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  padding: 0.9rem 1rem;
+  font-weight: 600;
+  color: var(--muted);
+  min-height: 48px;
+}
+.admin-tabs button:hover { color: var(--navy); }
+.admin-tabs button[aria-selected="true"] { color: var(--navy); border-bottom-color: var(--teal); }
+.admin-tabs .badge { background: var(--teal); margin-left: 0.35rem; }
+
+.admin-main { padding-block: 1.75rem 3rem; }
+.panel-head { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+.panel-head h2 { font-size: 1.35rem; margin: 0; }
+
+.admin-table-wrap {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow-x: auto;
+}
+.admin-table { margin: 0; min-width: 34rem; }
+.admin-table th {
+  background: var(--page);
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+.admin-table td, .admin-table th { padding: 0.75rem 1rem; vertical-align: middle; }
+.admin-table .actions { white-space: nowrap; text-align: right; }
+.admin-table .cell-main { font-weight: 600; color: var(--navy); }
+
+.message-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.1rem 1.25rem;
+  margin-bottom: 0.9rem;
+}
+.message-card.is-new { border-left: 4px solid var(--teal); }
+.message-card h3 { font-size: 1.05rem; margin: 0 0 0.2rem; }
+.message-card .from { color: var(--muted); font-size: 0.92rem; overflow-wrap: anywhere; }
+.message-card .text { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0.8rem 0; }
+.message-card .form-select { width: auto; min-height: 38px; }
+
+.toast-area {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1080;
+  width: min(24rem, calc(100vw - 2rem));
+}
+.toast-area .alert { box-shadow: 0 8px 24px rgba(18, 59, 93, 0.18); margin: 0.5rem 0 0; }
+
+.form-text { color: var(--muted); }
+.modal-title { color: var(--navy); font-weight: 700; }

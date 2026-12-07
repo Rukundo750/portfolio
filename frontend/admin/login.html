@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin sign in – Rukundo Ishimwe François</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/admin.css">
+</head>
+<body class="admin-login">
+  <main class="login-wrap">
+    <div class="form-panel login-panel">
+      <div class="text-center mb-4">
+        <span class="brand-mark mx-auto mb-3" aria-hidden="true">RI</span>
+        <h1 class="h4 mb-1">Portfolio admin</h1>
+        <p class="text-secondary mb-0">Sign in to manage your portfolio.</p>
+      </div>
+
+      <div id="loginAlert" role="alert" aria-live="assertive"></div>
+
+      <form id="loginForm" novalidate>
+        <div class="mb-3">
+          <label class="form-label" for="email">Email address</label>
+          <input class="form-control" id="email" name="email" type="email" maxlength="190" autocomplete="username" required>
+        </div>
+        <div class="mb-4">
+          <label class="form-label" for="password">Password</label>
+          <input class="form-control" id="password" name="password" type="password" maxlength="200" autocomplete="current-password" required>
+        </div>
+        <button class="btn btn-primary w-100" type="submit" id="loginButton">Sign in</button>
+      </form>
+
+      <p class="text-center mt-4 mb-0"><a href="/"><i class="bi bi-arrow-left" aria-hidden="true"></i> Back to the website</a></p>
+    </div>
+  </main>
+
+  <script src="/assets/js/common.js" defer></script>
+  <script src="/assets/js/admin-login.js" defer></script>
+</body>
+</html>

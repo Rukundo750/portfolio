@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact – Rukundo Ishimwe François</title>
+  <meta name="description" content="Send a message to Rukundo Ishimwe François about a role, a project or a collaboration.">
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="/"><span class="brand-mark" aria-hidden="true">RI</span>Rukundo Ishimwe François</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="/about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="/about.html#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="/about.html#education">Education</a></li>
+            <li class="nav-item"><a class="nav-link" href="/about.html#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="/projects.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="/contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="page-header">
+      <div class="container">
+        <h1>Contact</h1>
+        <p>For a role, a project or a question, send me a message with the form below.</p>
+      </div>
+    </div>
+
+    <section class="section" aria-label="Contact form">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-7">
+            <div class="form-panel">
+              <div id="formAlert" role="alert" aria-live="assertive" tabindex="-1"></div>
+              <form id="contactForm" novalidate>
+                <p class="text-secondary small">All fields are required.</p>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label" for="name">Your name</label>
+                    <input class="form-control" id="name" name="name" type="text" maxlength="120" autocomplete="name" required aria-describedby="nameError">
+                    <div class="invalid-feedback" id="nameError"></div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="email">Email address</label>
+                    <input class="form-control" id="email" name="email" type="email" maxlength="190" autocomplete="email" required aria-describedby="emailError">
+                    <div class="invalid-feedback" id="emailError"></div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="subject">Subject</label>
+                    <input class="form-control" id="subject" name="subject" type="text" maxlength="180" required aria-describedby="subjectError">
+                    <div class="invalid-feedback" id="subjectError"></div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="message">Message</label>
+                    <textarea class="form-control" id="message" name="message" rows="6" maxlength="5000" required aria-describedby="messageError"></textarea>
+                    <div class="invalid-feedback" id="messageError"></div>
+                  </div>
+                  <!-- Hidden from people; only automated bots fill it in. -->
+                  <div class="hp-field" aria-hidden="true">
+                    <label for="website">Leave this field empty</label>
+                    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-primary" type="submit" id="sendButton">Send message</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <h2 class="section-title">Other details</h2>
+            <ul class="contact-list mt-3">
+              <li>
+                <span class="icon-tile" aria-hidden="true"><i class="bi bi-geo-alt"></i></span>
+                <div><strong>Location</strong><span id="contactLocation">Kigali, Rwanda</span></div>
+              </li>
+              <li class="d-none" id="contactEmailRow">
+                <span class="icon-tile" aria-hidden="true"><i class="bi bi-envelope"></i></span>
+                <div><strong>Email</strong><a id="contactEmail" href="#"></a></div>
+              </li>
+              <li class="d-none" id="contactPhoneRow">
+                <span class="icon-tile" aria-hidden="true"><i class="bi bi-telephone"></i></span>
+                <div><strong>Phone</strong><a id="contactPhone" href="#"></a></div>
+              </li>
+              <li>
+                <span class="icon-tile" aria-hidden="true"><i class="bi bi-shield-check"></i></span>
+                <div><strong>Your privacy</strong><span>Your message is used only to reply to you. It is never shared or published.</span></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <span>&copy; <span data-year>2026</span> Rukundo Ishimwe François</span>
+      <span><a href="/projects.html">Projects</a> &middot; <a href="/contact.html">Contact</a></span>
+    </div>
+  </footer>
+
+  <script src="/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
+  <script src="/assets/js/common.js" defer></script>
+  <script src="/assets/js/contact.js" defer></script>
+</body>
+</html>
